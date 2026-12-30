@@ -1,9 +1,9 @@
 # VerifyScript contracts
 
-This branch adds [VerifyScript](https://verifyscript.org) contracts to the string scanning, encoding and limit calculations of qs. Check them with the release that the study used:
+This branch adds [VerifyScript](https://verifyscript.org) contracts to the string scanning, encoding and limit calculations of qs. Run the check from the repository root.
 
 ```sh
-npx verifyscript@0.0.22 check --isolated lib/formats.js lib/parse.js lib/stringify.js lib/utils.js
+npm run verify
 ```
 
 Expected result: 30 verified functions and no diagnostics.
