@@ -6,7 +6,7 @@ This branch adds [VerifyScript](https://verifyscript.org) contracts to the strin
 npx verifyscript@0.0.22 check --isolated lib/formats.js lib/parse.js lib/stringify.js lib/utils.js
 ```
 
-Expected result: 29 verified functions and no diagnostics.
+Expected result: 30 verified functions and no diagnostics.
 
 ## What the checks cover
 
